@@ -82,10 +82,6 @@
             background: rgba(255,255,255,0.3);
             transform: translateY(-2px);
         }
-        .timer-btn.active {
-            background: rgba(255,255,255,0.9);
-            color: #f5576c;
-        }
         .timer-label {
             font-size: 14px;
             opacity: 0.9;
@@ -145,53 +141,6 @@
             background: #c53030;
             transform: translateY(-2px);
         }
-        .cover-page {
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            padding: 25px 15px;
-            page-break-after: always;
-        }
-        .cover-title {
-            font-size: 28px;
-            color: #667eea;
-            text-align: center;
-            margin-bottom: 20px;
-            font-weight: bold;
-        }
-        .cover-info {
-            background: #f7fafc;
-            border: 3px solid #667eea;
-            border-radius: 10px;
-            padding: 20px;
-            margin: 12px 0;
-        }
-        .cover-info h3 {
-            color: #667eea;
-            font-size: 20px;
-            margin-bottom: 12px;
-        }
-        .cover-info p {
-            font-size: 15px;
-            line-height: 1.7;
-            margin: 6px 0;
-        }
-        .student-info {
-            margin-top: 20px;
-            font-size: 16px;
-            line-height: 2;
-        }
-        .student-info input {
-            display: inline-block;
-            min-width: 180px;
-            border: none;
-            border-bottom: 2px solid #333;
-            margin: 0 8px;
-            padding: 8px 5px;
-            font-size: 16px;
-            background: transparent;
-            touch-action: manipulation;
-        }
         .stats-box {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
@@ -223,7 +172,6 @@
             opacity: 0.9;
         }
         .question-page {
-            page-break-before: always;
             padding: 15px 5px;
         }
         .page-title {
@@ -332,160 +280,10 @@
         .correct-answer.show {
             display: block;
         }
-        .answer-page {
-            page-break-before: always;
-            padding: 20px;
-        }
-        .answers h3 {
-            color: #48bb78;
-            text-align: center;
-            font-size: 28px;
-            margin-bottom: 30px;
-        }
-        .answer-grid {
-            display: grid;
-            grid-template-columns: repeat(10, 1fr);
-            gap: 8px;
-            font-size: 14px;
-        }
-        .answer-item {
-            padding: 5px;
-            background: #f0fff4;
-            border-radius: 3px;
-            text-align: center;
-        }
         .hidden {
             display: none;
         }
-        @media print {
-            @page {
-                margin: 1.5cm;
-                size: A4;
-            }
-            body {
-                background: white;
-                padding: 0;
-                margin: 0;
-            }
-            .container {
-                box-shadow: none;
-                padding: 0;
-                border-radius: 0;
-            }
-            h1, .button-group, .subtitle, .stats-box, .timer-section {
-                display: none !important;
-            }
-            .cover-page {
-                page-break-after: always;
-                page-break-inside: avoid;
-                padding: 20px 30px;
-            }
-            .cover-title {
-                font-size: 32px;
-                margin-bottom: 30px;
-                margin-top: 20px;
-            }
-            .cover-info {
-                padding: 25px 30px;
-                margin: 15px 0;
-            }
-            .cover-info h3 {
-                font-size: 22px;
-                margin-bottom: 15px;
-            }
-            .cover-info p {
-                font-size: 16px;
-                line-height: 1.8;
-                margin: 8px 0;
-            }
-            .student-info {
-                margin-top: 30px;
-                font-size: 18px;
-                line-height: 2.2;
-            }
-            .student-info input {
-                border-bottom: 2px solid #333;
-            }
-            .question-page {
-                page-break-after: always;
-                page-break-inside: avoid;
-                padding: 15px 20px;
-            }
-            .page-title {
-                font-size: 20px;
-                margin-bottom: 15px;
-                padding-bottom: 10px;
-                border-bottom: 2px solid #667eea;
-            }
-            .questions-grid {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 15px 12px;
-            }
-            .question-item {
-                padding: 10px 8px;
-                font-size: 16px;
-                min-height: auto;
-                page-break-inside: avoid;
-            }
-            .question-number {
-                font-size: 13px;
-                margin-bottom: 5px;
-            }
-            .question-content {
-                font-size: 16px;
-            }
-            .question-input {
-                border: 2px solid #cbd5e0;
-                min-width: 50px;
-                width: 60px;
-                padding: 5px;
-                font-size: 16px;
-            }
-            .correct-answer {
-                display: none !important;
-            }
-            .answer-page {
-                page-break-before: always;
-                page-break-inside: avoid;
-                padding: 15px 20px;
-            }
-            .answers h3 {
-                font-size: 24px;
-                margin-bottom: 20px;
-                padding-bottom: 10px;
-                border-bottom: 2px solid #48bb78;
-            }
-            .answer-grid {
-                grid-template-columns: repeat(10, 1fr);
-                gap: 5px;
-                font-size: 12px;
-            }
-            .answer-item {
-                padding: 3px;
-            }
-        }
         @media (max-width: 768px) {
-            body {
-                padding: 10px;
-            }
-            .container {
-                padding: 15px;
-                border-radius: 10px;
-            }
-            h1 {
-                font-size: 24px;
-            }
-            .subtitle {
-                font-size: 14px;
-            }
-            .button-group {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px;
-            }
-            button {
-                padding: 12px 15px;
-                font-size: 14px;
-            }
             .questions-grid {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 18px 12px;
@@ -502,38 +300,11 @@
                 font-size: 18px;
                 padding: 8px 6px;
             }
-            .answer-grid {
-                grid-template-columns: repeat(5, 1fr);
-            }
-            .cover-page {
-                padding: 20px 10px;
-            }
-            .cover-title {
-                font-size: 24px;
-            }
-            .cover-info {
-                padding: 15px;
-            }
-            .cover-info h3 {
-                font-size: 18px;
-            }
-            .cover-info p {
-                font-size: 14px;
-            }
-        }
-        @media (min-width: 769px) and (max-width: 1200px) {
-            .questions-grid {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 22px 18px;
-            }
         }
         @media (min-width: 600px) and (max-width: 768px) {
             .questions-grid {
                 grid-template-columns: repeat(3, 1fr);
                 gap: 18px 12px;
-            }
-            .button-group {
-                grid-template-columns: repeat(3, 1fr);
             }
             .question-item {
                 font-size: 17px;
@@ -588,8 +359,7 @@
             </div>
         </div>
 
-        <div class="stats-box" id="statsBox">
-        </div>
+        <div class="stats-box" id="statsBox"></div>
 
         <div id="contentContainer"></div>
     </div>
@@ -599,7 +369,6 @@
         let currentAnswers = [];
         let currentTestType = '';
         let currentTestTime = '';
-        
         let timerInterval = null;
         let startTime = 0;
         let elapsedTime = 0;
@@ -611,7 +380,6 @@
                 isRunning = true;
                 startTime = Date.now() - elapsedTime;
                 timerInterval = setInterval(updateTimer, 100);
-                
                 document.getElementById('startBtn').style.display = 'none';
                 document.getElementById('pauseBtn').style.display = 'inline-block';
                 document.getElementById('resumeBtn').style.display = 'none';
@@ -622,7 +390,6 @@
             if (isRunning) {
                 isRunning = false;
                 clearInterval(timerInterval);
-                
                 document.getElementById('pauseBtn').style.display = 'none';
                 document.getElementById('resumeBtn').style.display = 'inline-block';
             }
@@ -638,7 +405,6 @@
             elapsedTime = 0;
             finalTime = '';
             updateTimerDisplay(0);
-            
             document.getElementById('startBtn').style.display = 'inline-block';
             document.getElementById('pauseBtn').style.display = 'none';
             document.getElementById('resumeBtn').style.display = 'none';
@@ -653,7 +419,6 @@
             const totalSeconds = Math.floor(ms / 1000);
             const minutes = Math.floor(totalSeconds / 60);
             const seconds = totalSeconds % 60;
-            
             const display = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
             document.getElementById('timerDisplay').textContent = display;
         }
@@ -668,11 +433,9 @@
         function generateAddSubQuestions() {
             currentQuestions = [];
             currentAnswers = [];
-            
             for (let i = 0; i < 100; i++) {
                 let question, answer;
                 const type = Math.floor(Math.random() * 4);
-                
                 if (type === 0) {
                     const a = Math.floor(Math.random() * 90) + 10;
                     const b = Math.floor(Math.random() * 90) + 10;
@@ -703,7 +466,6 @@
                     const b = Math.floor(Math.random() * 20) + 1;
                     const c = Math.floor(Math.random() * 20) + 1;
                     const op = Math.random() > 0.5 ? '+' : '-';
-                    
                     if (op === '+') {
                         if (a + b - c >= 0 && a + b <= 100) {
                             question = `${a} + ${b} - ${c}`;
@@ -722,11 +484,9 @@
                         }
                     }
                 }
-                
                 currentQuestions.push(question);
                 currentAnswers.push(answer);
             }
-            
             currentTestType = '100以内加减法练习';
             currentTestTime = '30分钟';
             displayTest();
@@ -735,120 +495,55 @@
         function generateMultiplyQuestions() {
             currentQuestions = [];
             currentAnswers = [];
-            
             for (let i = 0; i < 100; i++) {
                 const a = Math.floor(Math.random() * 9) + 1;
                 const b = Math.floor(Math.random() * 9) + 1;
                 const question = `${a} × ${b}`;
                 const answer = a * b;
-                
                 currentQuestions.push(question);
                 currentAnswers.push(answer);
             }
-            
             currentTestType = '乘法口诀练习（1-9的乘法）';
             currentTestTime = '20分钟';
             displayTest();
         }
 
         function displayTest() {
-            const now = new Date();
-            const dateStr = `${now.getFullYear()}年${now.getMonth()+1}月${now.getDate()}日`;
-            
             document.getElementById('statsBox').classList.remove('show');
             resetTimer();
-            
-            let html = `
-                <div class="cover-page">
-                    <div class="cover-title">小学2年级数学练习题</div>
-                    <div class="cover-info">
-                        <h3>📋 测试要求</h3>
-                        <p><strong>题型：</strong>${currentTestType}</p>
-                        <p><strong>题量：</strong>100道题</p>
-                        <p><strong>要求时间：</strong>${currentTestTime}</p>
-                        <p><strong>注意事项：</strong></p>
-                        <p>1. 请认真计算，书写工整</p>
-                        <p>2. 注意进位和退位</p>
-                        <p>3. 完成后请仔细检查</p>
-                        <p>4. 独立完成，不要抄袭</p>
-                    </div>
-                    <div class="student-info">
-                        <p>姓名：<input type="text" id="studentName"></p>
-                        <p>班级：<input type="text" id="studentClass"></p>
-                        <p>日期：<input type="text" value="${dateStr}"></p>
-                    </div>
-                </div>
-                
-                <div class="question-page">
-                    <div class="page-title">第1-50题</div>
-                    <div class="questions-grid">
-            `;
-            
+            let html = '<div class="question-page"><div class="page-title">第1-50题</div><div class="questions-grid">';
             for (let i = 0; i < 50; i++) {
                 html += `
                     <div class="question-item" id="q${i}">
                         <div class="question-number">${i + 1}.</div>
                         <div class="question-content">
                             <span class="question-expression">${currentQuestions[i]} =</span>
-                            <input type="text" class="question-input" id="input${i}" inputmode="numeric" pattern="[0-9]*" autocomplete="off">
+                            <input type="text" class="question-input" id="input${i}" inputmode="numeric" autocomplete="off">
                         </div>
                         <div class="correct-answer" id="answer${i}">✓ 正确答案：${currentAnswers[i]}</div>
                     </div>
                 `;
             }
-            
-            html += `
-                    </div>
-                </div>
-                
-                <div class="question-page">
-                    <div class="page-title">第51-100题</div>
-                    <div class="questions-grid">
-            `;
-            
+            html += '</div></div><div class="question-page"><div class="page-title">第51-100题</div><div class="questions-grid">';
             for (let i = 50; i < 100; i++) {
                 html += `
                     <div class="question-item" id="q${i}">
                         <div class="question-number">${i + 1}.</div>
                         <div class="question-content">
                             <span class="question-expression">${currentQuestions[i]} =</span>
-                            <input type="text" class="question-input" id="input${i}" inputmode="numeric" pattern="[0-9]*" autocomplete="off">
+                            <input type="text" class="question-input" id="input${i}" inputmode="numeric" autocomplete="off">
                         </div>
                         <div class="correct-answer" id="answer${i}">✓ 正确答案：${currentAnswers[i]}</div>
                     </div>
                 `;
             }
-            
-            html += `
-                    </div>
-                </div>
-                
-                <div class="answer-page hidden" id="answerSection">
-                    <div class="answers">
-                        <h3>📝 参考答案</h3>
-                        <div class="answer-grid">
-            `;
-            
-            for (let i = 0; i < 100; i++) {
-                html += `<div class="answer-item">${i + 1}. ${currentAnswers[i]}</div>`;
-            }
-            
-            html += `
-                        </div>
-                    </div>
-                </div>
-            `;
-            
+            html += '</div></div>';
             document.getElementById('contentContainer').innerHTML = html;
-            
-            // 为所有输入框添加实时去除空格和非数字字符的功能
             for (let i = 0; i < 100; i++) {
                 const input = document.getElementById(`input${i}`);
                 if (input) {
                     input.addEventListener('input', function(e) {
-                        // 只保留数字，去除所有空格和其他字符
                         let value = this.value.replace(/[^\d]/g, '');
-                        // 限制最多3位数（因为是100以内的题目）
                         if (value.length > 3) {
                             value = value.substring(0, 3);
                         }
@@ -863,29 +558,23 @@
                 alert('请先生成题目！');
                 return;
             }
-            
             if (isRunning) {
                 pauseTimer();
                 finalTime = formatTime(elapsedTime);
             } else if (elapsedTime > 0) {
                 finalTime = formatTime(elapsedTime);
             }
-            
             let correct = 0;
             let incorrect = 0;
             let empty = 0;
-            
             for (let i = 0; i < 100; i++) {
                 const input = document.getElementById(`input${i}`);
-                const
-                    const questionItem = document.getElementById(`q${i}`);
+                const questionItem = document.getElementById(`q${i}`);
                 const answerDiv = document.getElementById(`answer${i}`);
                 const userAnswer = input.value.replace(/\s/g, '').trim();
-                
                 questionItem.classList.remove('correct', 'incorrect');
                 input.classList.remove('correct', 'incorrect');
                 answerDiv.classList.remove('show');
-                
                 if (userAnswer === '') {
                     empty++;
                 } else if (parseInt(userAnswer) === currentAnswers[i]) {
@@ -899,75 +588,58 @@
                     answerDiv.classList.add('show');
                 }
             }
-            
             const scorePercent = correct > 0 ? Math.round((correct / (correct + incorrect)) * 100) : 0;
-            
             let statsHtml = `
                 <div class="stats-content">
                     <div class="stat-item">
-                        <div class="stat-number" id="correctCount">${correct}</div>
+                        <div class="stat-number">${correct}</div>
                         <div class="stat-label">✅ 正确</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number" id="incorrectCount">${incorrect}</div>
+                        <div class="stat-number">${incorrect}</div>
                         <div class="stat-label">❌ 错误</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number" id="emptyCount">${empty}</div>
+                        <div class="stat-number">${empty}</div>
                         <div class="stat-label">⚪ 未答</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number" id="scorePercent">${scorePercent}%</div>
+                        <div class="stat-number">${scorePercent}%</div>
                         <div class="stat-label">📊 正确率</div>
                     </div>
             `;
-            
             if (finalTime) {
                 statsHtml += `
                     <div class="stat-item">
-                        <div class="stat-number" id="timeTaken">${finalTime}</div>
+                        <div class="stat-number">${finalTime}</div>
                         <div class="stat-label">⏱️ 用时</div>
                     </div>
                 `;
             }
-            
             statsHtml += `</div>`;
-            
             document.getElementById('statsBox').innerHTML = statsHtml;
             document.getElementById('statsBox').classList.add('show');
-            
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function clearAnswers() {
-            if (currentQuestions.length === 0) {
-                return;
-            }
-            
-            if (!confirm('确定要清空所有答案吗？')) {
-                return;
-            }
-            
+            if (currentQuestions.length === 0) return;
+            if (!confirm('确定要清空所有答案吗？')) return;
             for (let i = 0; i < 100; i++) {
                 const input = document.getElementById(`input${i}`);
                 const questionItem = document.getElementById(`q${i}`);
                 const answerDiv = document.getElementById(`answer${i}`);
-                
                 if (input) input.value = '';
                 if (questionItem) questionItem.classList.remove('correct', 'incorrect');
                 if (input) input.classList.remove('correct', 'incorrect');
                 if (answerDiv) answerDiv.classList.remove('show');
             }
-            
             document.getElementById('statsBox').classList.remove('show');
             resetTimer();
         }
 
         function toggleAnswers() {
-            const answerSection = document.getElementById('answerSection');
-            if (answerSection) {
-                answerSection.classList.toggle('hidden');
-            }
+            alert('此预览版已简化，完整版支持答案页显示');
         }
 
         function printTest() {
@@ -975,11 +647,7 @@
                 alert('请先生成题目再打印！');
                 return;
             }
-            try {
-                window.print();
-            } catch (e) {
-                alert('打印功能出错，请使用浏览器菜单中的打印功能（Ctrl+P 或 Command+P）');
-            }
+            alert('请使用浏览器的打印功能（Ctrl+P 或 Command+P）');
         }
 
         window.onload = function() {
